@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Liste des Formulaires</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            margin: 20px;
+            background-color: white;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #4CAF50;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<h2 style="text-align:center;">Liste des Formulaires</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>Nom Utilisateur</th>
+            <th>Email</th>
+            <th>Poste</th>
+            <th>Date de Création</th>
+        </tr>
+    </thead>
+   <tbody>
+    <tr th:each="form : ${formulaire}">
+        <td th:text="${form.user.name}"></td>
+        <td th:text="${form.reclamationType}"></td>
+        <td th:text="${form.reclamation}"></td>
+        <td th:text="${form.reclamationDate}"></td>
+    </tr>
+</tbody>
+
+</table>
+
+</body>
+</html>

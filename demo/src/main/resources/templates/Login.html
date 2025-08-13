@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Connexion</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <h2>Connexion</h2>
+ <form action="/auth/login" method="post">
+    <label for="username">Nom d'utilisateur:</label>
+    <input type="text" id="username" name="username" required><br><br>
+
+    <label for="password">Mot de passe:</label>
+    <input type="password" id="password" name="password" required><br><br>
+
+    <button type="submit">Se connecter</button>
+</form>
+
+
+    <p style="color:red;">
+        <!-- Affichage de l'erreur si mauvais login -->
+        <script>
+            if (window.location.href.includes("error=true")) {
+                document.write("Nom d'utilisateur ou mot de passe incorrect.");
+            }
+        </script>
+    </p>
+</body>
+</html>
